@@ -1,0 +1,22 @@
+/* Keep the equity cover's detail and separation from the cream background. */
+.work__link--growth-quality {
+  --work-rest-filter: saturate(1) brightness(1) contrast(1.02);
+  --work-hover-filter: saturate(1.05) brightness(1) contrast(1.04);
+  border-color: hsla(154, 24%, 36%, .28);
+  box-shadow: 0 8px 20px hsla(154, 24%, 20%, .14);
+}
+
+.work__link--growth-quality::after {
+  background: none;
+}
+
+/* Replace Cormorant's long-tailed Q with a compact serif glyph. */
+.work__title-q {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .83em;
+  font-weight: 400;
+}
+
+.dark-theme .work__link--growth-quality .work__img {
+  filter: saturate(.95) brightness(.9) contrast(1.04);
+}
